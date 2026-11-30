@@ -2,17 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>LPI Exam Practice</title>
+  <title>CompTIA Project Plus Exam Practice</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- Start screen -->
   <div id="startScreen" class="start-screen">
     <div class="start-card">
-      <h1>LPI Exam Practice</h1>
+      <h1>CompTIA Project Plus Exam Practice</h1>
       <p>Choose quiz length:</p>
       <div class="choices">
-        <button id="start40" type="button">40 Questions (random)</button>
+        <button id="start40" type="button">40 Random Questions</button>
+        <button id="start90" type="button">90 Random Questions (exam)</button>
         <button id="startAll" type="button">All Questions</button>
       </div>
     </div>
@@ -47,6 +48,7 @@
 
     const startScreen = document.getElementById('startScreen');
     const start40 = document.getElementById('start40');
+    const start90 = document.getElementById('start90');
     const startAll = document.getElementById('startAll');
 
     let quizData = [];
@@ -97,6 +99,7 @@
     }
 
     start40.addEventListener('click', () => loadQuiz(40));
+    start90.addEventListener('click', () => loadQuiz(90));
     startAll.addEventListener('click', () => loadQuiz()); // all
 
     restartBtn.addEventListener('click', () => {

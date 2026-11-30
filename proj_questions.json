@@ -1,17 +1,19 @@
 [
   {
     "id": 1,
-    "question": "What are the differences between hard disk drives and solid state disks? (Choose two.)",
+    "question": Which of the following are characteristics of a project? (Choose three.)",
     "options": [
-      "Hard disks can fail due to physical damage, while solid state disks cannot fail.",
-      "Solid state disks can store many times as much data as hard disk drives.",
-      "/dev/sda is a hard disk device while /dev/ssda is a solid state disk.",
-      "Solid state disks provide faster access to stored data than hard disks.",
-      "Hard disks have a motor and moving parts, solid state disks do not."
+      "Uses Kanban boards.",
+      "Utilizes either the waterfall or agile methodology.",
+      "Has a definitive start and finish.",
+      "Lasts at least 3 months.",
+      "Is unique.",
+      "Has a reason or purpose."
     ],
     "answer": [
-      "Hard disks have a motor and moving parts, solid state disks do not.",
-      "Solid state disks provide faster access to stored data than hard disks."
+      "Has a definitive start and finish.",
+      "Is unique.",
+      "Has a reason or purpose."
     ]
   },
   {

@@ -18,58 +18,66 @@
   },
   {
     "id": 2,
-    "question": "Members of a team already have experience using Red Hat Enterprise Linux. For a small hobby project, the team wants to set up a Linux server without paying for a subscription. Which of the following Linux distributions allows the team members to apply as much of their Red Hat Enterprise Linux knowledge as possible?",
+    "question": "Which of the following are the CompTIA Project+ lifecycle phases? (Choose 5.)",
     "options": [
-      "CentOS",
-      "Debian GNU/Linux",
-      "Ubuntu Linux LTS",
-      "openSUSE",
-      "Raspbian"
+      "Definition",
+      "Discovery / Concept Preparation",
+      "Retirement",
+      "Execution",
+      "Consultation",
+      "Initiation",
+      "Planning",
+      "Closing"
     ],
     "answer": [
-      "CentOS"
+      "Discovery / Concept Preparation",
+      "Execution",
+      "Initiation",
+      "Planning",
+      "Closing"
     ]
   },
   {
     "id": 3,
-    "question": "Reverse DNS assigns hostnames to IP addresses. How is the name of the IP address 198.51.100.165 stored on a DNS server?",
+    "question": "Which of the following describes the sharing of software, information, data, and services with technological devices on demand?",
     "options": [
-      "In the A record for 165.100.51.198.ipv4.arpa.",
-      "In the REV record for arpa.in-addr.198.51.100.165.",
-      "In the RNAME record for 198-51-100-165.rev.arpa.",
-      "In the ARPA record for 165.100.51.198.rev.",
-      "In the PTR record for 165.100.51.198.in-addr.arpa."
+      "Infrastructure",
+      "Multi-tiered architecture",
+      "Cloud Computing",
+      "Networking",
+      "Software as a service (SaaS)"
     ],
     "answer": [
-      "In the PTR record for 165.100.51.198.in-addr.arpa."
+      "Cloud Computing"
     ]
   },
   {
     "id": 4,
-    "question": "Which of the following types of bus can connect hard disk drives with the motherboard?",
+    "question": "Which of the following are not a resource life cycle phases ? (Choose two.)",
     "options": [
-      "The RAM bus",
-      "The NUMA bus",
-      "The Auto bus",
-      "The CPU bus",
-      "The SATA bus"
+      "Successor Planning",
+      "End-of-life",
+      "Subscription",
+      "Hardware decommisioning",
+      "Maintinance",
+      "Revival"
     ],
     "answer": [
-      "The SATA bus"
+      "Subscription",
+      "Revival"
     ]
   },
   {
     "id": 5,
-    "question": "Which of the following commands can be used to resolve a DNS name to an IP address?",
+    "question": "You are working on a complex project and it's important that you show dependencies between tasks due to current resource shortages. What chart allows you to show such dependencies and why?",
     "options": [
-      "dnsname",
-      "query",
-      "dns",
-      "iplookup",
-      "host"
+      "A Gantt chart should be used because it easily shows the dependencies between the tasks and the critical path.",
+      "A PERT chart should be used because it shows the dependecies between the tasks along the entire project timeline.",
+      "A PERT chart should be used because it easily shows the dependencies between the tasks and the critical path.",
+      "A milestone chart should be used because it tracks utilization of funds alongside measureable timeframes.",
     ],
     "answer": [
-      "host"
+      "A PERT chart should be used because it easily shows the dependencies between the tasks and the critical path."
     ]
   },
   {

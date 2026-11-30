@@ -82,16 +82,15 @@
   },
   {
     "id": 6,
-    "question": "What information can be displayed by top?",
+    "question": "What is the correct formula for calculating ROI?",
     "options": [
-      "User accounts, ordered by the number of files.",
-      "Running processes, ordered by CPU or RAM consumption.",
-      "User accounts, ordered by the number of logins.",
-      "User groups, ordered by the number of members.",
-      "Existing files, ordered by their size."
+      "((Total Returns − Total Costs) ÷ Total Costs) × 100",
+      "((Total Costs - Total Returns) × Interest Rate) ÷ 100",
+      "(Interest Rate x Total Cost) - Total Returns",
+      "((Total Costs + Total Returns) × Total Returns) ÷ 100"
     ],
     "answer": [
-      "Running processes, ordered by CPU or RAM consumption."
+      "((Total Returns − Total Costs) ÷ Total Costs) × 100"
     ]
   },
   {

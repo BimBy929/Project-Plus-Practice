@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "question": Which of the following are characteristics of a project? (Choose three.)",
+    "question": "Which of the following are characteristics of a project? (Choose three.)",
     "options": [
       "Uses Kanban boards.",
       "Utilizes either the waterfall or agile methodology.",

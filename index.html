@@ -67,7 +67,7 @@
     document.querySelector('.nav-buttons').style.display = 'none';
 
     function loadQuiz(count /* number | undefined */) {
-      fetch('lpi_questions.json')
+      fetch('proj_questions.json')
         .then(response => response.json())
         .then(data => {
           let questions = shuffle(data);

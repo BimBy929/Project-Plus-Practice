@@ -18,7 +18,7 @@
   },
   {
     "id": 2,
-    "question": "Which of the following are the CompTIA Project+ lifecycle phases? (Choose 5.)",
+    "question": "Which of the following are the CompTIA Project+ lifecycle phases? (Choose five.)",
     "options": [
       "Definition",
       "Discovery / Concept Preparation",
@@ -95,116 +95,126 @@
   },
   {
     "id": 7,
-    "question": "Which of the following outputs comes from the command free?",
+    "question": "What is a stakeholder cube?",
     "options": [
-      "A. 21:04 up 14 dats, 7:43, 3 users, load average: 0.89, 1.00, 0.99",
-      "avg-cpu:  %user   %nice %system %iowait  %steal   %idle\n16.36    0.00    2.99    1.06    0.00   79.59",
-      "Filesystem      Size  Used Avail Use% Mounted on \n/dev/nvme0n1p2  468G   33G  412G   8% /",
-      "120K  /tmp",
-      "total        used        free      shared  buff/cache   available\nMem:            15Gi       2.3Gi         9Gi       910Mi       3.0Gi        11Gi\nSwap:          2.0Gi          0B       2.0Gi"
+      "A 3 dimensional model that classifies stakeholders by their power, interest, and attitude.",
+      "A model that represents individual stakeholders as cubes making them easier to visualise.",
+      "A methodology combining extreme coding with the ideas of Francis Cubeonis (Cube).",
+      "A 3 dimensional model that illustrates progect progress to stakeholders.",
+      "A stakeholder cube is not a recognized project management term."
     ],
     "answer": [
-      "total        used        free      shared  buff/cache   available\nMem:            15Gi       2.3Gi         9Gi       910Mi       3.0Gi        11Gi\nSwap:          2.0Gi          0B       2.0Gi"
+      "A 3 dimensional model that classifies stakeholders by their power, interest, and attitude."
     ]
   },
   {
     "id": 8,
-    "question": "What is true about the dmesg command? (Choose two.)",
+    "question": "The waterfall project management approach is also refered to as what?",
     "options": [
-      "It might not display older information because it was overwritten by newer information.",
-      "It sends messages to the command lines of all current user sessions.",
-      "It traces the execution of a command and shows each step the program carries out.",
-      "It displays the content of the Linux kernel\u2019s ring buffer.",
-      "It immediately outputs all new messages written to the system journal."
+      "Agile",
+      "Alcendiary",
+      "Simple",
+      "Predictive",
+      "Domino"
     ],
     "answer": [
-      "It displays the content of the Linux kernel\u2019s ring buffer.",
-      "It might not display older information because it was overwritten by newer information."
+      "Predictive"
     ]
   },
   {
     "id": 9,
-    "question": "Which of the following outputs could stem from the command last?",
+    "question": "What is the primary priority of the agile methodology?",
     "options": [
-      "1 ls\n 2 cat text.txt\n 3 logout",
-      "Password for user last changed at Sat Mar 31 16:38:57 EST 2018",
-      "Last login: Fri Mar 23 10:56:39 2018 from server.example.com",
-      "EXT4-fs(dm7): mountes filesystem with ordered data mode. Opts: (null)",
-      "root tty2 Wed May 17 21:11 - 21:11 (00:00)"
+      "Maximize ROI for stakeholders",
+      "Continuous development regardless of cost",
+      "Customer satisfaction through continuous delivery of valuable software",
+      "Remain adaptive to constantly changing budgets",
+      "Do more with less",
+      "Consistently communicate with individuals working on the project so that they stay properly motivated"
     ],
     "answer": [
-      "root tty2 Wed May 17 21:11 - 21:11 (00:00)"
+      "Customer satisfaction through continuous delivery of valuable software"
     ]
   },
   {
     "id": 10,
-    "question": "What is true about the owner of a file?",
+    "question": "What three indicators point towards a project that should utilize the waterfall methodology? (Choose three.)",
     "options": [
-      "The user owning a file must be a member of the file\u2019s group.",
-      "The owner of a file cannot be changed once it is assigned to an owner.",
-      "Each file is owned by exactly one user and one group.",
-      "The owner of a file always has full permissions when accessing the file.",
-      "When a user is deleted, all files owned by the user disappear."
+      "Requirements are expected to change over time.",
+      "Stakeholders only expect quarterly updates.",
+      "Major changes are not anticipated.",
+      "The number of team members working on the project exceeds 40.",
+      "The project is primarily within an unregulated industry.",
+      "Multiple portions of the project cannot start until the preceding one finshes."
     ],
     "answer": [
-      "Each file is owned by exactly one user and one group."
+      "Stakeholders only expect quarterly updates.",
+      "Major changes are not anticipated.",
+      "Multiple portions of the project cannot start until the preceding one finshes."
     ]
   },
   {
     "id": 11,
-    "question": "What is the UID of the user root?",
+    "question": "Which of the following is true regarding a Scrum sprint? (Choose three.)",
     "options": [
-      "255",
-      "0",
-      "1",
-      "-1",
-      "65536"
+      "It should have a fixed time-frame.",
+      "Sprints should not be shorter than 2 weeks.",
+      "The product owner decides work work during the sprint is executed.",
+      "It should produce a working iteration of the product.",
+      "It will start with a planning meeting and end with a retrospective.",
+      "The team members should be prepared to halt the sprint if ROI doesn't meet managements expectations."
     ],
     "answer": [
-      "0"
+      "It should have a fixed time-frame.",
+      "It should produce a working iteration of the product.",
+      "It will start with a planning meeting and end with a retrospective."
     ]
   },
   {
     "id": 12,
-    "question": "Which permissions are set on a regular file once the permissions have been modified with the command chmod 654 file.txt?",
+    "question": "SAFe is what?",
     "options": [
-      "d\u2014wxr-x--",
-      "drw-r-xr--",
-      "\u2013rwxrw---x",
-      "\u2013wxr-x--x",
-      "-rw-r-xr--"
+      "A regulatory body dealing with workplace safety in the IT industry.",
+      "An influential book about effective project management written by Jason Westland.",
+      "A framework for scaling the agile methodology.",
+      "An acronym to remember the correct way to organize kanban boards.",
+      "A type of extreme programing primarily used in Europe."
     ],
     "answer": [
-      "-rw-r-xr--"
+      "A framework for scaling the agile methodology."
     ]
   },
   {
     "id": 13,
-    "question": "Which of the following tar options handle compression? (Choose two.)",
+    "question": "PRINCE2 is what? (Choose three.)",
     "options": [
-      "-z",
-      "-g",
-      "-z2",
-      "-bz",
-      "-j"
+      "A historical project management methodology used in the early auto industry.",
+      "Primarily used in Europe.",
+      "A process model famous for its creator.",
+      "A process model for project organization and control.",
+      "Stands for Projects IN Controlled Environments",
+      "A legacy project management methodolgy that has largely been replaced by more modern equivalents.",
+      "Stands for Project Resources, Integration, Networks, Coordination, Estimation and Evaluation."
     ],
     "answer": [
-      "-z",
-      "-j"
+      "Primarily used in Europe.",
+      "A process model for project organization and control.",
+      "Stands for Projects IN Controlled Environments"
     ]
   },
   {
     "id": 14,
-    "question": "Which of the following permissions are set on the /tmp/ directory?",
+    "question": "Which is true of XP (Extreme Programing) (Choose two.)?",
     "options": [
-      "rwX",
-      "rwxrwxrwt",
-      "r-xr-X--t",
-      "rwSrw-rw-",
-      "rwxrwS---"
+      "It is a software development framework.",
+      "Utilizes a strong focus on not focusing on customer feedback until major revisions.",
+      "A project management methodology developed by Microsoft.",
+      "It is based around frequent releases, continuous feedback, and disciplined engineering practices rather than rigid schedules or extensive documentation.",
+      "Encourages team members to work individually and combine code later during 'Extreme Meetings'."
     ],
     "answer": [
-      "rwxrwxrwt"
+      "It is a software development framework.",
+      "It is based around frequent releases, continuous feedback, and disciplined engineering practices rather than rigid schedules or extensive documentation."
     ]
   },
   {

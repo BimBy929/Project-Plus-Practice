@@ -219,100 +219,97 @@
   },
   {
     "id": 15,
-    "question": "What information is stored in /etc/passwd? (Choose three.)",
+    "question": "It's never a good idea to combine elements of different project management frameworks. True or false?",
     "options": [
-      "The user\u2019s default shell",
-      "The user\u2019s storage space limit",
-      "The username",
-      "The numerical user ID",
-      "The encrypted password"
+      "True",
+      "False"
     ],
     "answer": [
-      "The user\u2019s default shell",
-      "The username",
-      "The numerical user ID"
+      "False"
     ]
   },
   {
     "id": 16,
-    "question": "Which command adds the new user tux and creates the user\u2019s home directory with default configuration files?",
+    "question": "What is the 'predictive' methodology often also known as?",
     "options": [
-      "useradd \u2013m tux",
-      "defaultuser tux",
-      "useradd \u2013o default tux",
-      "passwd \u2013a tux",
-      "usercreate tux"
+      "Abnormal",
+      "Agile",
+      "Waterfall",
+      "FOSS",
+      "Transparent",
+      "Integrated"
     ],
     "answer": [
-      "useradd \u2013m tux"
+      "Waterfall"
     ]
   },
   {
     "id": 17,
-    "question": "Which of the following commands creates an archive file work.tar from the contents of the directory ./work/?",
+    "question": "Which of the following is true about product requirements in an Agile project?",
     "options": [
-      "tar work > work.tar",
-      "tar work.tar < ./work/",
-      "tar --new work.tar ./work/",
-      "tar \u2013cf work.tar ./work/",
-      "tar \u2013create work.tgz \u2013content ./work/"
+      "They are ultimately managed by the SCRUM master.",
+      "They are expected to change over time.",
+      "The project will have to completely restart if they change over the course of work.",
+      "A great deal of effort goes into analyzing them at the begining."
     ],
     "answer": [
-      "tar \u2013cf work.tar ./work/"
+       "They are expected to change over time."
     ]
   },
   {
     "id": 18,
-    "question": "The current directory contains the following file: -rwxr-xr-x 1 root root 859688 Feb 7 08:15 test.sh Given that the file is a valid shell script, how can this script be executed? (Choose two.)",
+    "question": "Which of the following projects is best suited for the waterfall methodology?",
     "options": [
-      "bash test.sh",
-      "${test.sh}",
-      "cmd ./test.sh",
-      "./test.sh",
-      "run test.sh"
+      "Research and development on an emerging technology.",
+      "Construction of a new house.",
+      "Development of a new phone application where features are based on feedback",
+      "A new marketing campaign capitilizing on fast-moving trends.",
+      "A building renovation project with unknowns expected to arise during work."
     ],
     "answer": [
-      "bash test.sh",
-      "./test.sh"
+      "Construction of a new house."
     ]
   },
   {
     "id": 19,
-    "question": "Which of the following keys can be pressed to exit less?",
+    "question": "Which of the following projects is best suited for the agile methology?",
     "options": [
-      "l",
-      "e",
-      "q",
-      "!",
-      "x"
+      "Manufacturing of a metal pole to a pre-defined established design with strict specifications.",
+      "Development of specialized software to detailed contract-defined specifications.",
+      "Creation of videogame ment to capitilize on modern social media trends.",
+      "Installing signs onto a storefront with defined acceptance criteria."
     ],
     "answer": [
-      "q"
+      "Creation of videogame ment to capitilize on modern social media trends."
     ]
   },
   {
     "id": 20,
-    "question": "What keyword is used in a shell script to begin a loop? (Specify one keyword only, without any additional information.)",
+    "question": "Which of the following is most true when it comes to the agile project managemetent methodology?",
     "options": [
-      "for",
-      "forloop"
+      "Works best when supervision is minimal.",
+      "Anticipates and expects resources and/or requirements to change.",
+      "Made with teams exceeding 70 members in mind.",
+      "Only works for projects within a few niche industries."
     ],
     "answer": [
-      "for"
+      "Anticipates and expects resources and/or requirements to change."
     ]
   },
   {
     "id": 21,
-    "question": "Which of the following commands will search for the file foo.txt under the directory /home?",
+    "question": "Which of the following are values of Agile? (Choose two.)",
     "options": [
-      "find /home \u2013 file foo.txt",
-      "find /home \u2013name foo.txt",
-      "find /home foo.txt",
-      "search /home \u2013file foo.txt",
-      "search /home foo. txt"
+      "We value detailed documentation over following a plan.",
+      "We value customer collaboration over contract negotiation",
+      "We value responding to change over working software",
+      "We value team members with ideas over experience.",
+      "We value individuals and interactions over processes and tools",
+      "We value reducing initial cost regardless of projected value."
     ],
     "answer": [
-      "find /home \u2013name foo.txt"
+      "We value customer collaboration over contract negotiation",
+      "We value individuals and interactions over processes and tools"
     ]
   },
   {
